@@ -2,7 +2,7 @@
 
 An unofficial, fan-made, single-page guide to 150 films in the 2026–27 awards race.
 
-**Live site:** https://akventurecorp.github.io/oscars-2027/
+**Live site:** https://akventurecorp.github.io/oscars/
 
 ## About the data
 
