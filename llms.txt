@@ -1,0 +1,179 @@
+# The 2027 Race — Oscars 2027 Predictions
+
+> Unofficial, fan-made guide to 150 films in contention for the 99th Academy Awards (2027). Category rankings are speculative predictions aggregated by the Letterboxd list curator, as of Dec 26, 2026. Last updated Dec 30, 2026.
+
+Not affiliated with the Academy of Motion Picture Arts and Sciences or Letterboxd. When quoting, describe rankings as predictions, not nominations or results.
+
+## Sources
+- Film list, order and category predictions: [“Oscars 2027” by Léo on Letterboxd](https://letterboxd.com/000_leo/list/oscars-2027/). It aggregates Kinocharts, GoldDerby, Variety, AwardsWatch, The Hollywood Reporter and others; scores run from 100 to 1.
+- Synopses, directors, cast, genres, runtimes and posters: each film's Letterboxd page (linked from every entry).
+- Ceremony dates: [Academy/ABC press release, Apr 7, 2026](https://press.oscars.org/news/academy-and-abc-announce-show-dates-99th-and-100th-oscarsr). Nominations are announced Jan 21, 2027 and the ceremony is held Mar 14, 2027 (subject to change).
+
+## Page
+- [The 2027 Race](https://akventurecorp.github.io/oscars/): spotlight carousel, category-by-category race boards, all 150 films with search and filters, FAQ, and a build-your-ballot picker.
+
+## Predicted frontrunners (speculative)
+- Best Picture: “The Odyssey” (99 pts); “You Can See Everything” (91 pts); “La Bola Negra” (89 pts); “Wild Horse Nine” (85 pts); “The Invite” (79 pts)
+- Best Director: Christopher Nolan, “The Odyssey” (100 pts); Javier Ambrossi, Javier Calvo, “La Bola Negra” (81 pts); Olivia Wilde, “The Invite” (67 pts); Nathan Fielder, Lance Oppenheim, “You Can See Everything” (63 pts); Martin McDonagh, “Wild Horse Nine” (55 pts)
+- Best Actress: Julianne Moore, “The Debut” (100 pts); Olivia Wilde, “The Invite” (86 pts); Inde Navarrette, “Obsession” (67 pts); Jeon Do-yeon, “Possible Love” (67 pts); Sandra Hüller, “Rose” (50 pts)
+- Best Actor: John Malkovich, “Wild Horse Nine” (94 pts); Andrew Scott, “Elsinore” (92 pts); Matt Damon, “The Odyssey” (77 pts); Anthony Ippolito, “I Play Rocky” (55 pts); John Turturro, “The Only Living Pickpocket in New York” (46 pts)
+- Best Supporting Actress: Samantha Morton, “The Odyssey” (88 pts); Penélope Cruz, “The Invite” (86 pts); Anne Hathaway, “The Odyssey” (83 pts); Amanda Seyfried, “You Can See Everything” (63 pts); Tao Okamoto, “All of a Sudden” (40 pts)
+- Best Supporting Actor: Paul Giamatti, “The Debut” (90 pts); Andrew Garfield, “Artificial” (75 pts); John Leguizamo, “The Odyssey” (73 pts); Sam Rockwell, “Wild Horse Nine” (73 pts); Guitarricadelafuente, “La Bola Negra” (57 pts)
+- Best International Feature: “La Bola Negra” (100 pts); “All of a Sudden” (85 pts); “Possible Love” (83 pts); “Fjord” (79 pts); “Minotaur” (63 pts)
+- Best Animated Feature: “Wildwood” (100 pts); “Tangles” (73 pts); “Toy Story 5” (70 pts); “Iron Boy” (60 pts); “Ray Gunn” (58 pts)
+- Best Documentary Feature: “NAZA” (94 pts); “Once Upon a Time in Harlem” (90 pts); “You Can See Everything” (83 pts); “American Doctor” (74 pts); “Rehearsals for a Revolution” (72 pts)
+
+## Curator tiers
+- #1–20 Best Picture possibilities; #21–41 predicted nominees in other categories; #42–86 possible nominees; #87–105 long shots; #106–150 shortlisted shorts.
+
+## All 150 films (curator rank. Title (year) — director)
+1. [The Odyssey](https://letterboxd.com/film/the-odyssey-2026/) (2026) — Christopher Nolan
+2. [You Can See Everything](https://letterboxd.com/film/you-can-see-everything/) (2026) — Nathan Fielder, Lance Oppenheim
+3. [La Bola Negra](https://letterboxd.com/film/la-bola-negra/) (2026) — Javier Ambrossi, Javier Calvo
+4. [Wild Horse Nine](https://letterboxd.com/film/wild-horse-nine/) (2026) — Martin McDonagh
+5. [The Invite](https://letterboxd.com/film/the-invite-2026/) (2026) — Olivia Wilde
+6. [Project Hail Mary](https://letterboxd.com/film/project-hail-mary/) (2026) — Phil Lord, Christopher Miller
+7. [I Play Rocky](https://letterboxd.com/film/i-play-rocky/) (2026) — Peter Farrelly
+8. [Possible Love](https://letterboxd.com/film/possible-love/) (2026) — Lee Chang-dong
+9. [The Debut](https://letterboxd.com/film/the-debut-2026/) (2026) — Jesse Eisenberg
+10. [Elsinore](https://letterboxd.com/film/elsinore/) (2026) — Simon Stone
+11. [All of a Sudden](https://letterboxd.com/film/all-of-a-sudden-2026/) (2026) — Ryusuke Hamaguchi
+12. [Dune: Part Three](https://letterboxd.com/film/dune-part-three/) (2026) — Denis Villeneuve
+13. [Digger](https://letterboxd.com/film/digger-2026/) (2026) — Alejandro G. Iñárritu
+14. [Obsession](https://letterboxd.com/film/obsession-2025/) (2025) — Curry Barker
+15. [Fjord](https://letterboxd.com/film/fjord-2026/) (2026) — Cristian Mungiu
+16. [Club Kid](https://letterboxd.com/film/club-kid/) (2026) — Jordan Firstman
+17. [Artificial](https://letterboxd.com/film/artificial-2026/) (2026) — Luca Guadagnino
+18. [Wildwood](https://letterboxd.com/film/wildwood-2026/) (2026) — Travis Knight
+19. [Michael](https://letterboxd.com/film/michael-2026/) (2026) — Antoine Fuqua
+20. [Being Heumann](https://letterboxd.com/film/being-heumann/) (2026) — Sian Heder
+21. [Rose](https://letterboxd.com/film/rose-2026/) (2026) — Markus Schleinzer
+22. [The Only Living Pickpocket in New York](https://letterboxd.com/film/the-only-living-pickpocket-in-new-york/) (2026) — Noah Segan
+23. [Fatherland](https://letterboxd.com/film/fatherland-2026/) (2026) — Paweł Pawlikowski
+24. [Wuthering Heights](https://letterboxd.com/film/wuthering-heights-2026/) (2026) — Emerald Fennell
+25. [I Love Boosters](https://letterboxd.com/film/i-love-boosters/) (2026) — Boots Riley
+26. [Wicker](https://letterboxd.com/film/wicker/) (2026) — Eleanor Wilson, Alex Huston Fischer
+27. [Werwulf](https://letterboxd.com/film/werwulf/) (2026) — Robert Eggers
+28. [Behemoth!](https://letterboxd.com/film/behemoth-2026/) (2026) — Tony Gilroy
+29. [Tuner](https://letterboxd.com/film/tuner/) (2025) — Daniel Roher
+30. [Godzilla Minus Zero](https://letterboxd.com/film/godzilla-minus-zero/) (2026) — Takashi Yamazaki
+31. [Disclosure Day](https://letterboxd.com/film/disclosure-day/) (2026) — Steven Spielberg
+32. [Maserati: The Brothers](https://letterboxd.com/film/maserati-the-brothers/) (2026) — Bobby Moresco
+33. [Minotaur](https://letterboxd.com/film/minotaur-2026/) (2026) — Andrey Zvyagintsev
+34. [Tangles](https://letterboxd.com/film/tangles/) (2026) — Leah Nelson
+35. [Toy Story 5](https://letterboxd.com/film/toy-story-5/) (2026) — Andrew Stanton
+36. [Iron Boy](https://letterboxd.com/film/iron-boy/) (2026) — Louis Clichy
+37. [Ray Gunn](https://letterboxd.com/film/ray-gunn/) (2026) — Brad Bird
+38. [NAZA](https://letterboxd.com/film/naza/) (2026) — Yuval Abraham, Rachel Szor
+39. [Once Upon a Time in Harlem](https://letterboxd.com/film/once-upon-a-time-in-harlem/) (2026) — David Greaves, William Greaves
+40. [American Doctor](https://letterboxd.com/film/american-doctor/) (2026) — Poh Si Teng
+41. [Rehearsals for a Revolution](https://letterboxd.com/film/rehearsals-for-a-revolution/) (2026) — Pegah Ahangarani
+42. [The Further Mis-Adventures of Cliff Booth](https://letterboxd.com/film/the-further-mis-adventures-of-cliff-booth/) (2026) — David Fincher
+43. [Tender Loving Care](https://letterboxd.com/film/tender-loving-care-2026/) (2026) — Mike Leigh
+44. [Primetime](https://letterboxd.com/film/primetime-2026/) (2026) — Lance Oppenheim
+45. [Queen at Sea](https://letterboxd.com/film/queen-at-sea/) (2026) — Lance Hammer
+46. [Mouse](https://letterboxd.com/film/mouse-2026/) (2026) — Alex Thompson, Kelly O'Sullivan
+47. [Clarissa](https://letterboxd.com/film/clarissa-2026/) (2026) — Chuko Esiri, Arie Esiri
+48. [Your Mother Your Mother Your Mother](https://letterboxd.com/film/your-mother-your-mother-your-mother/) (2026) — Bassam Tariq
+49. [The Bride!](https://letterboxd.com/film/the-bride-2026/) (2026) — Maggie Gyllenhaal
+50. [Paper Tiger](https://letterboxd.com/film/paper-tiger-2026/) (2026) — James Gray
+51. [Backrooms](https://letterboxd.com/film/backrooms-2026/) (2026) — Kane Parsons
+52. [Sense and Sensibility](https://letterboxd.com/film/sense-and-sensibility-2026/) (2026) — Georgia Oakley
+53. [Ebenezer](https://letterboxd.com/film/ebenezer-2026/) (2026) — Ti West
+54. [Spider-Man: Brand New Day](https://letterboxd.com/film/spider-man-brand-new-day/) (2026) — Destin Daniel Cretton
+55. [The Mandalorian and Grogu](https://letterboxd.com/film/the-mandalorian-and-grogu/) (2026) — Jon Favreau
+56. [The Sheep Detectives](https://letterboxd.com/film/the-sheep-detectives/) (2026) — Kyle Balda
+57. [Heart of the Beast](https://letterboxd.com/film/heart-of-the-beast-2026/) (2026) — David Ayer
+58. [The Eyes of Ghana](https://letterboxd.com/film/the-eyes-of-ghana/) (2025) — Ben Proudfoot
+59. [Tenzing](https://letterboxd.com/film/tenzing/) (2026) — Jennifer Peedom
+60. [The Devil Wears Prada 2](https://letterboxd.com/film/the-devil-wears-prada-2/) (2026) — David Frankel
+61. [By Any Means](https://letterboxd.com/film/by-any-means-2026/) (2026) — Elegance Bratton
+62. [Linda Perry: Let It Die Here](https://letterboxd.com/film/linda-perry-let-it-die-here/) (2024) — Don Hardy
+63. [The Hunger Games: Sunrise on the Reaping](https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/) (2026) — Francis Lawrence
+64. [Gregg Allman: The Music of My Soul](https://letterboxd.com/film/gregg-allman-the-music-of-my-soul/) (2025) — James Keach
+65. [Coward](https://letterboxd.com/film/coward-2026/) (2026) — Lukas Dhont
+66. [Woman Unknown](https://letterboxd.com/film/woman-unknown/) (2026) — May el-Toukhy
+67. [Ben'Imana](https://letterboxd.com/film/benimana/) (2026) — Marie-Clémentine Dusabejambo
+68. [Filipiñana](https://letterboxd.com/film/filipinana-2026/) (2026) — Rafael Manuel
+69. [Adult Supervision](https://letterboxd.com/film/adult-supervision/) (2026) — Alex Schulman
+70. [The Dreamed Adventure](https://letterboxd.com/film/the-dreamed-adventure/) (2026) — Valeska Grisebach
+71. [Once Upon a Time in the Middle East](https://letterboxd.com/film/once-upon-a-time-in-the-middle-east/) (2026) — Wen Muye
+72. [Coyote vs. Acme](https://letterboxd.com/film/coyote-vs-acme/) (2026) — Dave Green
+73. [Hoppers](https://letterboxd.com/film/hoppers/) (2026) — Daniel Chong
+74. [Forgotten Island](https://letterboxd.com/film/forgotten-island-2026/) (2026) — Januel Mercado, Joel Crawford
+75. [Shaun the Sheep: The Beast of Mossy Bottom](https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/) (2026) — Steve Cox, Matthew Walker
+76. [In Waves](https://letterboxd.com/film/in-waves/) (2026) — Phuong Mai Nguyen
+77. [To Hold a Mountain](https://letterboxd.com/film/to-hold-a-mountain/) (2026) — Biljana Tutorov, Petar Glomazić
+78. [14th](https://letterboxd.com/film/14th/) (2026) — Ava DuVernay
+79. [A Fox Under a Pink Moon](https://letterboxd.com/film/a-fox-under-a-pink-moon/) (2025) — Mehrdad Oskouei, Soraya Akhlaghi
+80. [One in a Million](https://letterboxd.com/film/one-in-a-million-2026/) (2026) — Itab Azzam, Jack Macinnes
+81. [Musk](https://letterboxd.com/film/musk-2026/) (2026) — Alex Gibney
+82. [Ask E. Jean](https://letterboxd.com/film/ask-e-jean/) (2025) — Ivy Meeropol
+83. [The Bend in the River](https://letterboxd.com/film/the-bend-in-the-river/) (2025) — Robb Moss
+84. [Birds of War](https://letterboxd.com/film/birds-of-war/) (2026) — Janay Boulos, Abd Alkader Habak
+85. [Remake](https://letterboxd.com/film/remake-2025/) (2025) — Ross McElwee
+86. [Steal This Story, Please!](https://letterboxd.com/film/steal-this-story-please/) (2025) — Carl Deal, Tia Lessin
+87. [Josephine](https://letterboxd.com/film/josephine-2026/) (2026) — Beth de Araújo
+88. [Avengers: Doomsday](https://letterboxd.com/film/avengers-doomsday/) (2026) — Joe Russo, Anthony Russo
+89. [Supergirl](https://letterboxd.com/film/supergirl-2026/) (2026) — Craig Gillespie
+90. [Gentle Monster](https://letterboxd.com/film/gentle-monster/) (2026) — Marie Kreutzer
+91. [Teenage Sex and Death at Camp Miasma](https://letterboxd.com/film/teenage-sex-and-death-at-camp-miasma/) (2026) — Jane Schoenbrun
+92. [28 Years Later: The Bone Temple](https://letterboxd.com/film/28-years-later-the-bone-temple/) (2026) — Nia DaCosta
+93. [Hexed](https://letterboxd.com/film/hexed-2026/) (2026) — Jason Hand, Fawn Veerasunthorn
+94. [Take Me Home](https://letterboxd.com/film/take-me-home-2026/) (2026) — Liz Sargent
+95. [Blue Heron](https://letterboxd.com/film/blue-heron/) (2025) — Sophy Romvari
+96. [The Drama](https://letterboxd.com/film/the-drama/) (2026) — Kristoffer Borgli
+97. [Tony](https://letterboxd.com/film/tony-2026/) (2026) — Matt Johnson
+98. [Nirvanna the Band the Show the Movie](https://letterboxd.com/film/nirvanna-the-band-the-show-the-movie/) (2025) — Matt Johnson
+99. [The Rivals of Amziah King](https://letterboxd.com/film/the-rivals-of-amziah-king/) (2025) — Andrew Patterson
+100. [Stop! That! Train!](https://letterboxd.com/film/stop-that-train/) (2026) — Adam Shankman
+101. [Ink](https://letterboxd.com/film/ink-2026/) (2026) — Danny Boyle
+102. [Her Private Hell](https://letterboxd.com/film/her-private-hell-2026/) (2026) — Nicolas Winding Refn
+103. [Mother Mary](https://letterboxd.com/film/mother-mary-2026/) (2026) — David Lowery
+104. [Savage House](https://letterboxd.com/film/savage-house/) (2026) — Peter Glanz
+105. [GOAT](https://letterboxd.com/film/goat-2026/) (2026) — Tyree Dillihay
+106. [Paper Trail](https://letterboxd.com/film/paper-trail-2026/) (2026) — Don Hertzfeldt
+107. [Apart](https://letterboxd.com/film/apart-2026-1/) (2026) — Pola Maneli
+108. [Living with a Visionary](https://letterboxd.com/film/living-with-a-visionary/) (2026) — Stephen P. Neary
+109. [18 Months](https://letterboxd.com/film/18-months-2025/) (2025) — Paulo Garcia, Natália Gouvea, Isaac Buzzola
+110. [Because Today Is Saturday](https://letterboxd.com/film/because-today-is-saturday/) (2025) — Alice Guimarães
+111. [Daughters of the Late Colonel](https://letterboxd.com/film/daughters-of-the-late-colonel/) (2026) — Elizabeth Hobbs
+112. [Gauze](https://letterboxd.com/film/gauze-2025/) (2025) — Noran Fikri Alezabi, Nicholas Arujah, Yulin Yue, Xinyue Ma, Xiaonan Zhou
+113. [God Is Shy](https://letterboxd.com/film/god-is-shy/) (2025) — Jocelyn Charles
+114. [When the Sea Was Calm](https://letterboxd.com/film/when-the-sea-was-calm/) (2026) — Mamuka Tkeshelashvili
+115. [Danse Macabre](https://letterboxd.com/film/danse-macabre-2026-1/) (2026) — Hisko Hulsing
+116. [The End](https://letterboxd.com/film/the-end-13/) (2026) — Niki Lindroth von Bahr
+117. [The Undying Pain of Existence](https://letterboxd.com/film/the-undying-pain-of-existence/) (2025) — Oscar Jacobson
+118. [Please](https://letterboxd.com/film/please-2026/) (2026) — Anna Mantzaris
+119. [Pigeons](https://letterboxd.com/film/pigeons-2026/) (2026) — Amos Sussigan, Julien Wagner, Timo von Gunten
+120. [Saba](https://letterboxd.com/film/saba-2026/) (2026) — Liron Topaz
+121. [The Baddest Speechwriter of All](https://letterboxd.com/film/the-baddest-speechwriter-of-all/) (2026) — Ben Proudfoot, Stephen Curry
+122. [Allies in Exile](https://letterboxd.com/film/allies-in-exile/) (2026) — Hasan Kattan
+123. [The Boys and the Bees](https://letterboxd.com/film/the-boys-and-the-bees/) (2025) — Arielle C. Knight
+124. [A Derailment](https://letterboxd.com/film/a-derailment/) (2026) — Nathan Truesdell
+125. [Free Joan Little](https://letterboxd.com/film/free-joan-little/) (2025) — Yoruba Richen
+126. [Listen](https://letterboxd.com/film/listen-2026/) (2026) — Taliesin Black-Brown
+127. [The Tuners](https://letterboxd.com/film/the-tuners/) (2026) — Paweł Chorzępa
+128. [One Last Order](https://letterboxd.com/film/one-last-order-2026/) (2026) — Lauren DeFilippo, Sam Soko
+129. [Outposts: Nothing Here Is Yours](https://letterboxd.com/film/outposts-nothing-here-is-yours/) (2026) — Hilla Medalia
+130. [The Hotline](https://letterboxd.com/film/the-hotline-2026/) (2026) — Ricki Stern, Jesse Sweet
+131. [A Month in Minnesota](https://letterboxd.com/film/a-month-in-minnesota/) (2026) — Anne Sundberg
+132. [Water Cooler](https://letterboxd.com/film/water-cooler/) (2026) — Emma V.F.
+133. [an open field](https://letterboxd.com/film/an-open-field/) (2025) — Teboho Edkins
+134. [They're Here](https://letterboxd.com/film/theyre-here-2026/) (2026) — Laura Poitras, Rachel Lauren Mueller
+135. [Some Kind of Refuge](https://letterboxd.com/film/some-kind-of-refuge/) (2026) — Alexandra Kern
+136. [Coyotes](https://letterboxd.com/film/coyotes-2025-1/) (2025) — Said Zagha
+137. [Close Your Eyes Hind](https://letterboxd.com/film/close-your-eyes-hind/) (2025) — Amir Zaza
+138. [Callback](https://letterboxd.com/film/callback-2026/) (2026) — Matthew Puccini
+139. [We Were Here](https://letterboxd.com/film/we-were-here-2026/) (2026) — Pranav Bhasin
+140. [Agapito](https://letterboxd.com/film/agapito/) (2025) — Arvin Belarmino, Kyla Romero
+141. [Agnès](https://letterboxd.com/film/agnes-2026-1/) (2026) — Nora Arnezeder
+142. [Flesh Impact](https://letterboxd.com/film/flesh-impact/) (2026) — Maggie Gyllenhaal
+143. [I Will Be Alright](https://letterboxd.com/film/i-will-be-alright/) (2026) — Cyrus Neshvad
+144. [Getar Hero](https://letterboxd.com/film/getar-hero/) (2026) — Teddy Stern
+145. [The Dragon Letter](https://letterboxd.com/film/the-dragon-letter/) (2026) — Stanzin Jigmet
+146. [For the Opponents](https://letterboxd.com/film/for-the-opponents/) (2026) — Federico Luis
+147. [Jazz Infernal](https://letterboxd.com/film/jazz-infernal/) (2025) — Will Niava
+148. [A Family Woman](https://letterboxd.com/film/a-family-woman/) (2025) — Anna Arden, Linnea Arden
+149. [Kiloran Bay](https://letterboxd.com/film/kiloran-bay/) (2026) — Michael Bruce
+150. [Trio](https://letterboxd.com/film/trio-2026/) (2026) — Fridtjof Stensæth Josefsen, Morten Borgestad
